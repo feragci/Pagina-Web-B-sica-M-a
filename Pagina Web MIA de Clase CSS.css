@@ -1,0 +1,106 @@
+
+body::before {
+    content: ""; 
+    position: fixed; /* Asegura que cubra toda la pantalla */
+    width: 100%;
+    height: 100%;
+    background-image: url(Imagenes/bolasimg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.8; /* Nivel de transparencia (0 = invisible, 1 = opaco) */
+    z-index: -1; /* Envía el fondo detrás del contenido del body */
+}
+/* ----------------------------------------------- */  
+    #phistoria{
+
+        color:rgb(0, 0, 0); font-size: 16px;
+        font-style: italic; 
+    }
+/* ----------------------------------------------- */
+    #divhistoria1{
+
+        background-color:blue; padding: 10px; margin: 10px; 
+        border: solid black 2px;
+
+    }
+/* ----------------------------------------------- */
+    #divhistoria2{
+
+        background-color:rgb(231, 134, 69); padding: 10px; margin: 10px; 
+
+    }
+/* ----------------------------------------------- */
+    #thistoria {
+        
+        font-size: 37px;
+        color:black;
+
+    }
+/* ----------------------------------------------- */
+    .fotos{
+
+        border-radius: 100px;
+        border: solid black 2px;
+
+    }
+/* ----------------------------------------------- */
+     #fondovegeta1 {
+
+    background-color:gold;padding: 10px; margin: 10px;
+
+    }
+/* ----------------------------------------------- */
+     #fondovegeta2 {
+
+    background-color: royalblue;padding: 10px; margin: 10px;
+
+    }
+/* ----------------------------------------------- */
+     #fondogoku1 {
+
+    background-color: royalblue;padding: 10px; margin: 10px;
+
+    }
+/* ----------------------------------------------- */
+     #fondogoku2 {
+
+    background-color: orangered;padding: 10px; margin: 10px;
+
+    }
+/* ----------------------------------------------- */
+     #fondopiccolo1 {
+
+    background-color: rgb(36, 77, 36);padding: 10px; margin: 10px;
+
+    }
+/* ----------------------------------------------- */
+     #fondopiccolo2 {
+
+    background-color: lightgreen;padding: 10px; margin: 10px;
+    
+    }
+ /* ----------------------------------------------- */
+    #imagencabecera{
+
+        position: sticky;
+        top:30px;
+        border: solid black 2px;
+        background-color:burlywood;padding: 10px; margin: 10px;
+        z-index: 1
+    
+    }
+ /* ----------------------------------------------- */
+    #indice1{
+
+        background-color:blue; ;padding: 10px; margin: 10px;
+        border: solid black 2px;
+        
+    }
+ /* ----------------------------------------------- */
+    #indice2{
+
+        background-color:rgb(231, 134, 69); ;padding: 10px; margin: 10px;
+        
+    }
+ /* ----------------------------------------------- */
